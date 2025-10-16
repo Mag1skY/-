@@ -21,9 +21,12 @@ F12打开开发者模式
 <img width="721" height="329" alt="image" src="https://github.com/user-attachments/assets/eb40b7d9-cde2-40b4-b772-246513298f47" />
 
 6.
-输入
+输入  
 const v = document.getElementById('video_html5_api');
+//填上面复制的id  
 v.playbackRate = 16;
+//倍速(*16倍)  
 v.pause = false;
+
 <img width="591" height="659" alt="image" src="https://github.com/user-attachments/assets/ff9178af-1792-441d-87c1-7d9e3528dfc5" />
 
